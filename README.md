@@ -3,11 +3,11 @@
 A Unity bridge-building prototype where players place nodes, connect them with road or steel segments, and switch into a physics simulation to test whether the bridge holds together.
 
 ## Getting Started
-1. clone the repository somewhere on your disk
+1. Clone the repository somewhere on your disk
 2. Open Unity Hub
 3. Go to Projects (Left side of screen)
 4. Press Add -> Add project from disk
-5. Locate the cloned repository and open the root file
+5. Locate the cloned repository and open the root folder
 6. Open SEC-Bridge-Building-Game from the projects list (Unity will generate the necessary files)
 7. In Unity's file explorer, navigate to Assets/Scenes
 8. Open SampleScene.Unity
